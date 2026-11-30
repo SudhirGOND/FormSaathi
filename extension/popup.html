@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FormSaathi Extension</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    body { width: 330px; margin: 0; background: #f8f4ef; color: #1f2937; }
+    .header {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: white;
+      padding: 14px 16px;
+    }
+    .header h1 { margin: 0; font-size: 17px; font-weight: 800; }
+    .header p { margin: 3px 0 0; font-size: 11px; opacity: 0.9; }
+    .body { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .btn-primary {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+    }
+    .btn-primary:hover { filter: brightness(1.05); }
+    .card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 11px;
+    }
+    .card-title { font-size: 11px; font-weight: 700; color: #374151; margin-bottom: 6px; }
+    label { display: block; font-size: 10px; font-weight: 700; color: #6b7280; margin-bottom: 4px; margin-top: 8px; }
+    label:first-child { margin-top: 0; }
+    .row { display: flex; gap: 6px; }
+    input[type="text"], input[type="password"] {
+      flex: 1;
+      padding: 7px 9px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+    input[type="text"]:focus, input[type="password"]:focus {
+      outline: none;
+      border-color: #f97316;
+    }
+    .btn-save {
+      padding: 7px 11px;
+      border: none;
+      border-radius: 8px;
+      background: #1f2937;
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .server-status {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      margin-top: 5px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .dot-green { background: #22c55e; }
+    .dot-red { background: #ef4444; }
+    .dot-gray { background: #9ca3af; }
+    .dot-yellow { background: #f59e0b; animation: pulse 1s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .status { font-size: 10px; color: #059669; margin-top: 5px; min-height: 13px; }
+    .err { color: #dc2626; }
+    .info { color: #2563eb; }
+    .tips { font-size: 11px; color: #4b5563; line-height: 1.5; margin: 0; padding-left: 15px; }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #374151;
+    }
+    .toggle {
+      position: relative;
+      width: 36px;
+      height: 20px;
+    }
+    .toggle input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: #d1d5db;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .slider:before {
+      content: '';
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 3px;
+      top: 3px;
+      background: white;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+    input:checked + .slider { background: #f97316; }
+    input:checked + .slider:before { transform: translateX(16px); }
+    .api-key-hint { font-size: 10px; color: #9ca3af; margin-top: 3px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🎙️ FormSaathi</h1>
+    <p>Kisi bhi live website ka form bolkar bharein</p>
+  </div>
+  <div class="body">
+    <button id="launchBtn" class="btn-primary">
+      🎙️ इस वेबसाइट का फॉर्म भरें
+    </button>
+
+    <!-- Server status -->
+    <div class="card">
+      <div class="card-title">📡 Connection Status</div>
+      <div class="server-status">
+        <div id="dot" class="dot dot-gray"></div>
+        <span id="serverStatus">Checking...</span>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="card">
+      <div class="card-title">⚙️ Settings</div>
+
+      <label for="apiUrl">FormSaathi Server URL</label>
+      <div class="row">
+        <input id="apiUrl" type="text" placeholder="http://localhost:3000" />
+        <button id="saveBtn" class="btn-save">Save</button>
+      </div>
+
+      <label for="geminiKey">Gemini API Key (Backup)</label>
+      <div class="row">
+        <input id="geminiKey" type="password" placeholder="AIza..." />
+        <button id="saveKeyBtn" class="btn-save">Save</button>
+      </div>
+      <div class="api-key-hint">
+        Server nahi mile tab direct Gemini se kaam karega.<br>
+        Key lein: <a href="https://aistudio.google.com/app/apikey" target="_blank">aistudio.google.com</a>
+      </div>
+
+      <div style="margin-top: 10px;" class="toggle-row">
+        <span>Direct Gemini API (Server skip karo)</span>
+        <label class="toggle">
+          <input type="checkbox" id="directApi" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div id="saveStatus" class="status"></div>
+    </div>
+
+    <div class="card">
+      <ul class="tips">
+        <li>Is page ke saare fields Hindi mein samjhaunga</li>
+        <li><strong>Wispr Flow (Auto)</strong> ya <strong>Mic</strong> se bolein</li>
+        <li>Live website ke boxes apne aap fill honge</li>
+      </ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

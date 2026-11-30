@@ -1,0 +1,1265 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 1682
+>>
+stream
+0.200025 w
+0 G
+0.07 0.09 0.15 rg
+0. 540. 960. -540. re
+f
+0.92 0.35 0.05 rg
+0. 540. 960. -14. re
+f
+255. 255. 255. 0.1 k
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.984 0.573 0.235 rg
+64. 444. Td
+(ROUND 2 HACKATHON PROTOTYPE PITCH DECK) Tj
+ET
+BT
+/F2 46 Tf
+52.8999999999999986 TL
+1. g
+64. 375. Td
+(FormSaathi) Tj
+ET
+BT
+/F2 22 Tf
+25.2999999999999972 TL
+0.992 0.729 0.455 rg
+64. 332. Td
+(Voice-First & Photo-Guided Form Filling Assistant for Rural India) Tj
+ET
+BT
+/F1 15 Tf
+17.25 TL
+0.82 0.835 0.859 rg
+64. 280. Td
+(Helping millions of Hindi and regional-language citizens understand paper forms, government portals, and online) Tj
+T* (applications simply by speaking or clicking a photo - with zero English reading required.) Tj
+ET
+0.12 0.16 0.22 rg
+76. 180. m
+884. 180. l
+890.6274169979694761 180. 896. 174.627416997969533 896. 168. c
+896. 97. l
+896. 90.372583002030467 889.3725830020305239 85. 884. 85. c
+76. 85. l
+69.3725830020304812 85. 64. 91.627416997969533 64. 97. c
+64. 168. l
+64. 174.627416997969533 70.6274169979695188 180. 76. 180. c
+h
+f
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+1. g
+88. 150. Td
+(WHAT IS WORKING TODAY IN OUR PROTOTYPE:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.82 0.835 0.859 rg
+88. 126. Td
+(1. Mobile-first PWA with automatic Hindi voice walkthrough & MediaRecorder + Gemini audio extraction) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.82 0.835 0.859 rg
+88. 106. Td
+(2. Paper & Screenshot OCR \("kis jagah kya bharna hai" voice guide\) + Any-URL form importer + PDF/WhatsApp export) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.82 0.835 0.859 rg
+88. 86. Td
+(3. Chrome Extension \("FormSaathi Live"\) that translates and fills ANY live website form via voice) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3717
+>>
+stream
+0.200025 w
+0 G
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.92 0.35 0.05 rg
+0. 540. 960. -10. re
+f
+0.92 0.35 0.05 rg
+60. 506. m
+246. 506. l
+252.627416997969533 506. 258. 500.627416997969533 258. 494. c
+258. 494. l
+258. 487.372583002030467 251.372583002030467 482. 246. 482. c
+60. 482. l
+53.3725830020304812 482. 48. 488.627416997969533 48. 494. c
+48. 494. l
+48. 500.627416997969533 54.6274169979695188 506. 60. 506. c
+h
+f
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+1. g
+62. 490. Td
+(1. PROBLEM & SOLUTION) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 444. Td
+(Bridging India's Form Literacy & Language Gap) Tj
+ET
+0.9 0.91 0.92 RG
+1.5 w
+48. 426. m
+912. 426. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+48. 26. Td
+(FormSaathi  |  Voice-First Form Assistant for Rural India) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+860. 26. Td
+(Slide 2 / 6) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+60. 400. m
+451. 400. l
+457.627416997969533 400. 463. 394.627416997969533 463. 388. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 388. l
+48. 394.627416997969533 54.6274169979695188 400. 60. 400. c
+h
+B
+0.86 0.15 0.15 rg
+48. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+66. 369. Td
+(The Problem \(Who Suffers & Why\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 342. Td
+(- Who has the problem: Rural & semi-urban citizens, farmers, senior) Tj
+T* (citizens, daily-wage workers, and first-time smartphone users across) Tj
+T* (India.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 286. Td
+(- Almost all banking slips, PAN/Aadhaar updates, scholarship, ration,) Tj
+T* (and sarkari yojana portals are in English or complex bureaucratic) Tj
+T* (jargon.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 230. Td
+(- Consequences: Citizens pay middlemen / cyber-cafe agents Rs) Tj
+T* (50-300 per form, make spelling/number mistakes leading to rejections,) Tj
+T* (or miss welfare schemes entirely.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 174. Td
+(- Existing voice typing tools only transcribe raw words - they do not) Tj
+T* (explain what a field asks or format spoken Hindi \("paanch hazaar"\) into) Tj
+T* (clean form values \("5000"\).) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+509. 400. m
+900. 400. l
+906.6274169979694761 400. 912. 394.627416997969533 912. 388. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 388. l
+497. 394.627416997969533 503.627416997969533 400. 509. 400. c
+h
+B
+0.05 0.58 0.53 rg
+497. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+515. 369. Td
+(Our Solution: FormSaathi) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 342. Td
+(- Auto Voice Guide: Speaks each section & field aloud in warm, natural) Tj
+T* (Hindi so non-readers know exactly what to do.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 302. Td
+(- Photo-to-Voice Paper Guide: Users snap any paper form or) Tj
+T* (screenshot; Gemini Vision explains "kis jagah kya bharna hai") Tj
+T* (field-by-field before filling.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 246. Td
+(- Smart Voice Extraction: Converts natural spoken Hindi/Hinglish) Tj
+T* (\("paanch hazaar", "das May unnis sau assi"\) into exact English/digit) Tj
+T* (inputs.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 190. Td
+(- Live Website Extension & URL Mode: Works on ANY live website form) Tj
+T* (\(not just fixed templates\) and exports clean A4 PDFs / WhatsApp) Tj
+T* (summaries.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 4029
+>>
+stream
+1. w
+0.9 0.91 0.92 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.05 0.58 0.53 rg
+0. 540. 960. -10. re
+f
+0.05 0.58 0.53 rg
+60. 506. m
+246. 506. l
+252.627416997969533 506. 258. 500.627416997969533 258. 494. c
+258. 494. l
+258. 487.372583002030467 251.372583002030467 482. 246. 482. c
+60. 482. l
+53.3725830020304812 482. 48. 488.627416997969533 48. 494. c
+48. 494. l
+48. 500.627416997969533 54.6274169979695188 506. 60. 506. c
+h
+f
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+1. g
+62. 490. Td
+(2. TARGET USERS) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 444. Td
+(Who It Is For & Potential Scale in India) Tj
+ET
+0.9 0.91 0.92 RG
+1.5 w
+48. 426. m
+912. 426. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+48. 26. Td
+(FormSaathi  |  Voice-First Form Assistant for Rural India) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+860. 26. Td
+(Slide 3 / 6) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+60. 400. m
+308. 400. l
+314.627416997969533 400. 320. 394.627416997969533 320. 388. c
+320. 72. l
+320. 65.372583002030467 313.372583002030467 60. 308. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 388. l
+48. 394.627416997969533 54.6274169979695188 400. 60. 400. c
+h
+B
+0.92 0.35 0.05 rg
+48. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+66. 369. Td
+(Primary End Users) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 342. Td
+(- Rural & semi-urban smartphone users) Tj
+T* (comfortable with WhatsApp/YouTube voice) Tj
+T* (notes, not English forms.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 286. Td
+(- Farmers & beneficiaries applying for) Tj
+T* (PM-KISAN, ration cards, pensions, and bank) Tj
+T* (deposits.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 230. Td
+(- Senior citizens & low-literacy users needing) Tj
+T* (patient audio guidance.) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+356. 400. m
+604. 400. l
+610.6274169979694761 400. 616. 394.627416997969533 616. 388. c
+616. 72. l
+616. 65.372583002030467 609.3725830020305239 60. 604. 60. c
+356. 60. l
+349.372583002030467 60. 344. 66.627416997969533 344. 72. c
+344. 388. l
+344. 394.627416997969533 350.627416997969533 400. 356. 400. c
+h
+B
+0.15 0.39 0.92 rg
+344. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+362. 369. Td
+(B2B2C Force Multipliers) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 342. Td
+(- 500,000+ Common Service Centres \(CSCs) Tj
+T* (/ Jan Seva Kendras\) & Panchayat Mitras) Tj
+T* (assisting villagers daily.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 286. Td
+(- Rural bank mitras / Business) Tj
+T* (Correspondents helping customers with) Tj
+T* (deposit & KYC slips.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 230. Td
+(- NGOs and local cyber-cafes using the) Tj
+T* (Chrome Extension for faster, error-free) Tj
+T* (submissions.) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+652. 400. m
+900. 400. l
+906.6274169979694761 400. 912. 394.627416997969533 912. 388. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+652. 60. l
+645.3725830020305239 60. 640. 66.627416997969533 640. 72. c
+640. 388. l
+640. 394.627416997969533 646.6274169979694761 400. 652. 400. c
+h
+B
+0.05 0.58 0.53 rg
+640. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+658. 369. Td
+(Addressable Scale) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 342. Td
+(- 800M+ internet users in India; over 500M+) Tj
+T* (prefer Indian regional languages over) Tj
+T* (English.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 286. Td
+(- 400M+ rural mobile broadband subscribers) Tj
+T* (\(TRAI\) already using voice-first interfaces.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 246. Td
+(- 1B+ annual government, banking, and) Tj
+T* (education form submissions across India.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 206. Td
+(- Initial target: 50,000 active monthly) Tj
+T* (assisted users via 500 CSCs in Year 1.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3987
+>>
+stream
+1. w
+0.9 0.91 0.92 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.15 0.39 0.92 rg
+0. 540. 960. -10. re
+f
+0.15 0.39 0.92 rg
+60. 506. m
+246. 506. l
+252.627416997969533 506. 258. 500.627416997969533 258. 494. c
+258. 494. l
+258. 487.372583002030467 251.372583002030467 482. 246. 482. c
+60. 482. l
+53.3725830020304812 482. 48. 488.627416997969533 48. 494. c
+48. 494. l
+48. 500.627416997969533 54.6274169979695188 506. 60. 506. c
+h
+f
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+1. g
+62. 490. Td
+(3. TECH & DEPENDENCIES) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 444. Td
+(Dependencies, Cost Control & Resilience Plan) Tj
+ET
+0.9 0.91 0.92 RG
+1.5 w
+48. 426. m
+912. 426. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+48. 26. Td
+(FormSaathi  |  Voice-First Form Assistant for Rural India) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+860. 26. Td
+(Slide 4 / 6) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+60. 400. m
+451. 400. l
+457.627416997969533 400. 463. 394.627416997969533 463. 388. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 388. l
+48. 394.627416997969533 54.6274169979695188 400. 60. 400. c
+h
+B
+0.15 0.39 0.92 rg
+48. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+66. 369. Td
+(External Tools & AI Models Used) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 342. Td
+(- LLM & Multimodal Vision/Audio: Google Gemini Flash family) Tj
+T* (\(gemini-3-flash-preview with automatic multi-model fallback chain\) for) Tj
+T* (form OCR, HTML parsing, Hindi translation, and audio-to-field) Tj
+T* (extraction.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 270. Td
+(- Natural Hindi Voice \(TTS\): Gemini Neural TTS \(gemini-3.8-flash-lite-tts) Tj
+T* (/ gemini-2.5-flash-preview-tts\) converted to WAV with client-side) Tj
+T* (caching & prefetching.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 214. Td
+(- Browser Speech & Dictation: MediaRecorder API \(universal mic) Tj
+T* (capture\), Web Speech Synthesis \(Microsoft Swara / Google Hindi\), and) Tj
+T* (optional Wispr Flow dictation.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 158. Td
+(- Hosting & Runtime: Next.js 15 + Docker standalone container +) Tj
+T* (Chrome Manifest V3 Extension.) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+509. 400. m
+900. 400. l
+906.6274169979694761 400. 912. 394.627416997969533 912. 388. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 388. l
+497. 394.627416997969533 503.627416997969533 400. 509. 400. c
+h
+B
+0.92 0.35 0.05 rg
+497. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+515. 369. Td
+(What If Services Get Costly or Stop Working?) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 342. Td
+(- 1. Model Outage / Deprecation Resilience: Built-in fallback chain tries) Tj
+T* (5 Gemini models automatically; never depends on a single model) Tj
+T* (endpoint.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 286. Td
+(- 2. Zero-Cost TTS Fallback: If Gemini TTS is unavailable or) Tj
+T* (quota-limited, the app automatically switches to free on-device Web) Tj
+T* (Speech Synthesis \(Swara / hi-IN\) + in-memory audio caching to avoid) Tj
+T* (repeat API calls.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 214. Td
+(- 3. Keyless / Offline Mode: Core app boots without any API key; built-in) Tj
+T* (templates, inline editing, Wispr Flow / keyboard input, and local PDF) Tj
+T* (generation work with zero external AI cost.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+515. 158. Td
+(- 4. Cost Scaling Mitigation: Audio is compressed \(Opus/WebM\), fields) Tj
+T* (are batch-translated in one prompt, and open-weight local models) Tj
+T* (\(Whisper + Gemma/Llama\) can replace cloud APIs via the same API) Tj
+T* (route interface.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 3993
+>>
+stream
+1. w
+0.9 0.91 0.92 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.92 0.35 0.05 rg
+0. 540. 960. -10. re
+f
+0.92 0.35 0.05 rg
+60. 506. m
+246. 506. l
+252.627416997969533 506. 258. 500.627416997969533 258. 494. c
+258. 494. l
+258. 487.372583002030467 251.372583002030467 482. 246. 482. c
+60. 482. l
+53.3725830020304812 482. 48. 488.627416997969533 48. 494. c
+48. 494. l
+48. 500.627416997969533 54.6274169979695188 506. 60. 506. c
+h
+f
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+1. g
+62. 490. Td
+(4. LAUNCH & GROWTH) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 444. Td
+(How We Will Reach First Users & Scale) Tj
+ET
+0.9 0.91 0.92 RG
+1.5 w
+48. 426. m
+912. 426. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+48. 26. Td
+(FormSaathi  |  Voice-First Form Assistant for Rural India) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+860. 26. Td
+(Slide 5 / 6) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+60. 400. m
+308. 400. l
+314.627416997969533 400. 320. 394.627416997969533 320. 388. c
+320. 72. l
+320. 65.372583002030467 313.372583002030467 60. 308. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 388. l
+48. 394.627416997969533 54.6274169979695188 400. 60. 400. c
+h
+B
+0.05 0.58 0.53 rg
+48. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+66. 369. Td
+(Phase 1: First 1,000 Users) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 342. Td
+(- Partner with 10-20 local Jan Seva Kendras) Tj
+T* (\(CSCs\) & gram panchayats in UP/Bihar to) Tj
+T* (deploy the Chrome Extension on operator) Tj
+T* (PCs.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 270. Td
+(- Distribute the zero-install PWA link via) Tj
+T* (village WhatsApp groups for paper form) Tj
+T* (photo-scanning.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 214. Td
+(- Collect real dialect feedback \(Bhojpuri,) Tj
+T* (Awadhi, Maithili\) to tune extraction prompts.) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+356. 400. m
+604. 400. l
+610.6274169979694761 400. 616. 394.627416997969533 616. 388. c
+616. 72. l
+616. 65.372583002030467 609.3725830020305239 60. 604. 60. c
+356. 60. l
+349.372583002030467 60. 344. 66.627416997969533 344. 72. c
+344. 388. l
+344. 394.627416997969533 350.627416997969533 400. 356. 400. c
+h
+B
+0.92 0.35 0.05 rg
+344. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+362. 369. Td
+(Phase 2: Viral & Community Loop) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 342. Td
+(- Built-in "WhatsApp par Share karein") Tj
+T* (button shares filled summaries & app link) Tj
+T* (directly in family/village groups.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 286. Td
+(- Publish FormSaathi Live on Chrome Web) Tj
+T* (Store for cyber cafes and students.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+362. 246. Td
+(- Add 8+ regional languages \(Marathi,) Tj
+T* (Bengali, Tamil, Telugu, Gujarati\) using the) Tj
+T* (same pipeline.) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+652. 400. m
+900. 400. l
+906.6274169979694761 400. 912. 394.627416997969533 912. 388. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+652. 60. l
+645.3725830020305239 60. 640. 66.627416997969533 640. 72. c
+640. 388. l
+640. 394.627416997969533 646.6274169979694761 400. 652. 400. c
+h
+B
+0.15 0.39 0.92 rg
+640. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+658. 369. Td
+(Phase 3: Sustainability) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 342. Td
+(- B2C stays 100% free for rural citizens) Tj
+T* (\(supported via free-tier / CSR / state) Tj
+T* (e-governance grants\).) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 286. Td
+(- B2B SaaS / low-cost monthly license \(Rs) Tj
+T* (199/mo\) for CSCs, bank mitras, and) Tj
+T* (microfinance field agents for bulk form) Tj
+T* (automation.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+658. 214. Td
+(- API partnerships with fintech & agritech) Tj
+T* (onboarding flows.) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 2455
+>>
+stream
+1. w
+0.9 0.91 0.92 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.05 0.58 0.53 rg
+0. 540. 960. -10. re
+f
+0.05 0.58 0.53 rg
+60. 506. m
+246. 506. l
+252.627416997969533 506. 258. 500.627416997969533 258. 494. c
+258. 494. l
+258. 487.372583002030467 251.372583002030467 482. 246. 482. c
+60. 482. l
+53.3725830020304812 482. 48. 488.627416997969533 48. 494. c
+48. 494. l
+48. 500.627416997969533 54.6274169979695188 506. 60. 506. c
+h
+f
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+1. g
+62. 490. Td
+(PROTOTYPE SUMMARY) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 444. Td
+(One-Command Docker Setup & Demo Flow) Tj
+ET
+0.9 0.91 0.92 RG
+1.5 w
+48. 426. m
+912. 426. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+48. 26. Td
+(FormSaathi  |  Voice-First Form Assistant for Rural India) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.612 0.639 0.686 rg
+860. 26. Td
+(Slide 6 / 6) Tj
+ET
+1. g
+0.9 0.91 0.92 RG
+1. w
+60. 400. m
+900. 400. l
+906.6274169979694761 400. 912. 394.627416997969533 912. 388. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 388. l
+48. 394.627416997969533 54.6274169979695188 400. 60. 400. c
+h
+B
+0.05 0.58 0.53 rg
+48. 386. 5. -24. re
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.094 0.153 rg
+66. 369. Td
+(How Judges Can Run & Verify FormSaathi in 60 Seconds) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 342. Td
+(- One-Command Docker Startup: Run "docker compose up --build" from the public GitHub repository; app opens on http://localhost:3000.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 318. Td
+(- Works Without Secret Keys: Home screen, automatic Hindi voice walkthrough, built-in form templates, PDF export, and WhatsApp sharing all launch) Tj
+T* (cleanly without any .env file. AI endpoints return a clear "API key not set" message until GEMINI_API_KEY is provided.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 278. Td
+(- Three Core Modes in Demo Video: \(1\) Built-in voice form filling -> PDF, \(2\) Photo Scan \("kis jagah kya bharna hai" Hindi guide\), \(3\) Chrome Extension filling) Tj
+T* (a live external website form.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0.294 0.333 0.388 rg
+66. 238. Td
+(- Codebase: Custom Next.js 15 TypeScript app, 5 API routes \(process-voice, scan-form, fetch-form, translate-fields, tts\), MediaRecorder + Wispr Flow hooks,) Tj
+T* (and Chrome MV3 Extension.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R ]
+/Count 6
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 15 0 R
+/F2 16 0 R
+/F3 17 0 R
+/F4 18 0 R
+/F5 19 0 R
+/F6 20 0 R
+/F7 21 0 R
+/F8 22 0 R
+/F9 23 0 R
+/F10 24 0 R
+/F11 25 0 R
+/F12 26 0 R
+/F13 27 0 R
+/F14 28 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+29 0 obj
+<<
+/Producer (jsPDF 2.5.2)
+/CreationDate (D:20261129002029+05'30')
+>>
+endobj
+30 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000020828 00000 n 
+0000022682 00000 n 
+0000000015 00000 n 
+0000000120 00000 n 
+0000001854 00000 n 
+0000001959 00000 n 
+0000005728 00000 n 
+0000005833 00000 n 
+0000009914 00000 n 
+0000010020 00000 n 
+0000014060 00000 n 
+0000014167 00000 n 
+0000018213 00000 n 
+0000018320 00000 n 
+0000020917 00000 n 
+0000021043 00000 n 
+0000021174 00000 n 
+0000021308 00000 n 
+0000021446 00000 n 
+0000021570 00000 n 
+0000021699 00000 n 
+0000021831 00000 n 
+0000021967 00000 n 
+0000022095 00000 n 
+0000022222 00000 n 
+0000022351 00000 n 
+0000022484 00000 n 
+0000022586 00000 n 
+0000022935 00000 n 
+0000023021 00000 n 
+trailer
+<<
+/Size 31
+/Root 30 0 R
+/Info 29 0 R
+/ID [ <FA7AAC3874DFDEC6A9D9B2B21CF945A9> <FA7AAC3874DFDEC6A9D9B2B21CF945A9> ]
+>>
+startxref
+23125
+%%EOF
