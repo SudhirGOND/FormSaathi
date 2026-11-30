@@ -1,249 +1,146 @@
 # FormSaathi 🎙️
 
-> **आपका फॉर्म भरने का आसान साथी** — Voice-First Form Filling Assistant for Rural & Semi-Urban India
+> **आपका फॉर्म भरने का साथी** — Voice-First & Photo-Guided Form Filling Assistant for Rural & Semi-Urban India
 
-FormSaathi is a production-ready, mobile-first web application that lets users fill government and bank forms by **speaking in Hindi** (also understands Bhojpuri, Awadhi, Hinglish). No typing. No English literacy required.
+FormSaathi helps citizens who are not comfortable reading English or complex government/banking forms understand and fill **any** form simply by **speaking in Hindi** (including Bhojpuri, Awadhi, and Hinglish) or **taking a photo**.
 
 ---
 
-## ✨ Features
+## ✨ Key Capabilities
 
-| Feature | Details |
+| Feature | How It Works |
 |---|---|
-| 🎙️ Voice Input | Hindi STT via `webkitSpeechRecognition` (hi-IN) |
-| 🤖 AI Extraction | Google Gemini 2.5 Flash — extracts clean values from noisy spoken input |
-| 🔊 TTS | Browser `speechSynthesis` reads prompts & confirmations aloud in Hindi |
-| 📋 3 Ready Forms | Bank Deposit Slip, PAN/Sarkari Yojana, Gram Panchayat Complaint |
-| 📸 Scan Any Form | Camera/photo OCR via Gemini Vision — detects all fields automatically |
-| 📄 PDF Export | Styled A4 PDF generated client-side with jsPDF |
-| 📱 WhatsApp Share | Pre-formatted message with all filled values |
-| 🔄 Easy Correction | "Dubara Bolein" + Edit button on every field |
-| 📵 Offline-ready | Installs as PWA on Android Chrome |
+| 🎙️ **Universal Voice Capture** | Records real audio via `MediaRecorder` and extracts clean English/digit values using Gemini multimodal AI — plus **Wispr Flow / Live Dictation** auto-submit mode |
+| 🔊 **Human-Like Hindi Voice** | Speaks section guides, prompts, and confirmations in natural Indian Hindi via **Gemini Neural TTS** (`gemini-3.8-flash-lite-tts` with caching & prefetching) and automatic browser `speechSynthesis` fallback |
+| 📸 **Photo & Screenshot Scan** | Snap a paper form or mobile screenshot; Gemini Vision identifies every blank box and explains *"kis jagah kya bharna hai"* in Hindi before filling |
+| 🌐 **Any-URL Form Importer** | Paste any public online form URL to turn its fields into a step-by-step Hindi voice interview |
+| 🧩 **Chrome Extension (Live Websites)** | Injects a floating Hindi voice assistant onto **any live website form** (Google Forms, government portals, bank sites) and fills inputs directly in the DOM |
+| 📋 **Ready-to-Use Templates** | Built-in Bank Cash Deposit Slip, PAN / Sarkari Yojana Form, and Gram Panchayat Complaint (`Jan Sunwai`) |
+| 📄 **PDF Export & WhatsApp Share** | Generates a clean A4 summary PDF client-side (`jsPDF`) and a one-tap WhatsApp summary |
+| 📱 **Installable Mobile PWA** | Works on Android Chrome with offline shell caching (`manifest.json` + service worker) |
 
 ---
 
 ## 🚀 Quick Start
 
-### Option 1: Docker (One-Command Startup — Recommended)
+### Option 1: Docker (One-Command Startup)
 
-Starts FormSaathi on port `3000` with a single command (no `.env` file required to boot and view the main screen; add `GEMINI_API_KEY` optionally to enable AI voice extraction & photo scan):
+Starts FormSaathi on port `3000` with a single command. **No `.env` file or secret keys are required to start and view the main screen** — built-in forms, automatic Hindi voice fallback, and PDF export work out of the box, while AI endpoints return a clear `"API key not set"` message until a key is provided.
 
 ```bash
 docker compose up --build
 ```
 
-Then open **http://localhost:3000** in your browser.
+Open **http://localhost:3000** in your browser.
 
-To run with your Gemini API key:
+To run Docker with AI features enabled:
 ```bash
 GEMINI_API_KEY=your_gemini_api_key_here docker compose up --build
 ```
 
----
+### Option 2: Local Node.js Development (Node 20+)
 
-### Option 2: Local Node.js Setup
-
-### 1. Prerequisites
-- Node.js 18+ and pnpm (or npm)
-- A [Google AI Studio](https://aistudio.google.com) API key (free tier works)
-
-### 2. Clone & Install
-
-```bash
-git clone <your-repo-url>
-cd FormSaathi
-pnpm install
-# or: npm install
-```
-
-### 3. Set up Environment
-
-```bash
-cp .env.example .env.local
-```
-
-Edit `.env.local`:
-```
-GEMINI_API_KEY=your_gemini_api_key_here
-```
-
-Get your API key free at: https://aistudio.google.com/app/apikey
-
-### 4. Run Locally
-
-```bash
-pnpm dev
-# or: npm run dev
-```
-
-Open http://localhost:3000 on your phone (use `--hostname 0.0.0.0` to expose on LAN):
-```bash
-pnpm dev -- --hostname 0.0.0.0
-```
-
-Then open `http://YOUR_LOCAL_IP:3000` on your Android phone.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. *(Optional)* Copy `.env.example` to `.env.local` and add your [Google AI Studio](https://aistudio.google.com/app/apikey) key:
+   ```bash
+   cp .env.example .env.local
+   ```
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+3. Start the app:
+   ```bash
+   npm run dev
+   ```
+   Open **http://localhost:3000**.
 
 ---
 
-## 📦 Deploy to Vercel (Recommended)
+## 🌍 Real-World Deployment & Usage
 
-### Option A: One-click deploy
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+### 1. Mobile Users (PWA via HTTPS)
+1. Deploy this repository to **Vercel** (or any Docker host behind HTTPS) and set `GEMINI_API_KEY` in environment variables.
+2. Open the deployed URL in **Android Chrome** and tap **Add to Home Screen** (or the in-app install banner).
+3. Users can tap **📸 फोटो खींचकर समझें / भरें** for paper forms, **🌐 वेबसाइट लिंक से फॉर्म भरें** for online forms, or choose a ready template.
 
-1. Import this repo to Vercel
-2. Add Environment Variable: `GEMINI_API_KEY` = your key
-3. Deploy — done in 2 minutes!
-
-### Option B: Vercel CLI
-```bash
-npm i -g vercel
-vercel
-# Follow prompts, then add env var in Vercel dashboard
-```
-
----
-
-## 📱 Mobile Voice Setup
-
-For best results on Android:
-1. Open in **Chrome** browser
-2. Allow **microphone permission** when prompted
-3. For offline use: tap "Add to Home Screen" in Chrome menu
-
-**Browser compatibility:**
-- ✅ Chrome for Android (best)
-- ✅ Edge for Android
-- ⚠️ Safari iOS (limited SpeechRecognition support)
-- ✅ Chrome for Desktop (testing)
+### 2. CSC / Jan Seva Kendra & Desktop Operators (Chrome Extension)
+1. Open Chrome → `chrome://extensions/` → enable **Developer mode**.
+2. Click **Load unpacked** and select the `./extension` folder from this repository.
+3. Open **any live website form**, click the **FormSaathi** extension icon, and click **🎙️ इस वेबसाइट का फॉर्म भरें**.
+4. In the extension popup, you can point **FormSaathi Server URL** to your deployed URL (default: `http://localhost:3000`) or save a backup Gemini API key for direct mode.
 
 ---
 
 ## 🏗️ Project Structure
 
-```
-src/
-├── app/
-│   ├── layout.tsx          # Root layout, metadata, fonts
-│   ├── page.tsx            # Main router (home/form/scanner)
-│   ├── globals.css         # Tailwind + custom animations
-│   └── api/
-│       ├── process-voice/
-│       │   └── route.ts    # Gemini: extract value from Hindi speech
-│       └── scan-form/
-│           └── route.ts    # Gemini Vision: detect form fields from photo
-├── components/
-│   ├── HomeScreen.tsx      # Mode selection — template or scan
-│   ├── FormFiller.tsx      # Main voice conversation + form state
-│   ├── FormRenderer.tsx    # Field list with active/filled styling
-│   ├── VoiceButton.tsx     # Mic button with pulse rings + waveform
-│   └── PaperScanner.tsx    # Camera/upload + AI form detection
-├── hooks/
-│   └── useVoiceAssistant.ts # STT + TTS hook
-├── data/
-│   └── formTemplates.ts    # 3 built-in form templates
-├── types/
-│   └── form.ts             # TypeScript interfaces
-└── utils/
-    └── pdfGenerator.ts     # jsPDF A4 export + WhatsApp share
-```
-
----
-
-## 🛡️ API Routes
-
-### `POST /api/process-voice`
-Extracts clean English values from Hindi/Hinglish voice input.
-
-**Request:**
-```json
-{
-  "transcript": "Mera naam Rameshwar Prasad Yadav hai",
-  "fieldName": "Full Name",
-  "fieldType": "text",
-  "fieldFormat": null
-}
-```
-
-**Response:**
-```json
-{
-  "extractedValue": "Rameshwar Prasad Yadav",
-  "hindiConfirmation": "Theek hai, Rameshwar Prasad Yadav likh diya hai."
-}
-```
-
-### `POST /api/scan-form`
-Sends a form image to Gemini Vision to detect all fields.
-
-**Request:**
-```json
-{
-  "imageBase64": "...(base64 image)...",
-  "mimeType": "image/jpeg"
-}
-```
-
-**Response:**
-```json
-{
-  "formTitle": "Ration Card Form",
-  "formTitleHindi": "राशन कार्ड फॉर्म",
-  "greeting": "Namaste! Ration card form bharte hain...",
-  "fields": [...]
-}
+```text
+├── Dockerfile                 # Multi-stage Node 20 Alpine standalone build
+├── docker-compose.yml         # One-command startup on port 3000 (no .env required)
+├── .env.example               # Placeholder environment variable template
+├── extension/                 # Manifest V3 Chrome Extension (FormSaathi Live)
+│   ├── manifest.json
+│   ├── background.js          # Server + localhost/127.0.0.1 + direct Gemini fallback
+│   ├── content.js             # Shadow DOM voice panel & live DOM form filler
+│   ├── content.css            # Active/filled field highlights
+│   ├── popup.html / popup.js  # Server URL, status check & API key settings
+│   └── icons/
+├── public/                    # PWA manifest, service worker (sw.js), app icons
+└── src/
+    ├── app/
+    │   ├── page.tsx           # Main view router (Home / FormFiller / Scanner / URL)
+    │   └── api/
+    │       ├── process-voice/ # Gemini audio & text -> clean form value extraction
+    │       ├── scan-form/     # Gemini Vision OCR -> Hindi field guide + structure
+    │       ├── fetch-form/    # Fetches public form URLs -> Hindi voice fields
+    │       ├── translate-fields/ # Translates live webpage fields for extension
+    │       ├── tts/           # Gemini Neural Hindi TTS (WAV) with CORS
+    │       └── health/        # Health check endpoint
+    ├── components/
+    │   ├── HomeScreen.tsx     # Auto-narrated Hindi home screen
+    │   ├── FormFiller.tsx     # Voice loop, inline edit, PDF & WhatsApp export
+    │   ├── FormRenderer.tsx   # Accessible field cards
+    │   ├── PaperScanner.tsx   # Camera/upload + "kis jagah kya bharna hai" guide
+    │   ├── UrlFormImporter.tsx
+    │   ├── LiveTranscriptBar.tsx
+    │   ├── VoiceButton.tsx
+    │   └── PwaInstaller.tsx
+    ├── hooks/
+    │   ├── useVoiceAssistant.ts # MediaRecorder capture + natural Hindi TTS
+    │   └── useWisprFlow.ts      # Auto-submit dictation hook
+    ├── lib/gemini.ts          # Resilient Gemini Flash multi-model fallback chain
+    ├── data/formTemplates.ts  # Built-in Hindi/English form templates
+    ├── types/form.ts
+    └── utils/
+        ├── hindiTts.ts        # Neural TTS client cache, prefetch & browser fallback
+        └── pdfGenerator.ts    # Client-side A4 PDF & WhatsApp summary generator
 ```
 
 ---
 
-## 🌐 Language Support
+## 🛡️ API Endpoints
 
-FormSaathi is tuned for:
-- **Hindi** (primary — Devanagari & Roman script)
-- **Bhojpuri** (spoken Hindi variants, number words)
-- **Awadhi** (number words, regional pronunciations)
-- **Hinglish** (mixed Hindi-English, common in urban settings)
-
-Number word conversions handled:
-> `ek do teen char paanch chhah saat aath nau shunya`
-> `das, bees, pachaas, so, hazaar, lakh`
-
----
-
-## 🔒 Privacy & Security
-
-- API key is server-side only — never exposed to client
-- Voice data is processed in real-time and not stored
-- Form data lives only in browser memory — cleared on page refresh
-- PDF generated client-side — no data leaves your device for PDF export
+| Endpoint | Method | Purpose |
+|---|---|---|
+| `/api/health` | `GET` | Service health check |
+| `/api/process-voice` | `POST` | Converts spoken Hindi audio or text into clean formatted field values |
+| `/api/scan-form` | `POST` | Analyzes a paper/screenshot form image and returns Hindi field guides |
+| `/api/fetch-form` | `POST` | Parses a public form URL into voice-guided Hindi fields |
+| `/api/translate-fields` | `POST` | Translates detected live webpage fields into Hindi prompts |
+| `/api/tts` | `POST` | Generates natural Indian Hindi `audio/wav` speech via Gemini TTS |
 
 ---
 
-## 🧩 Chrome Extension (Fill ANY Live Website)
+## 🔒 Privacy & Resilience
 
-FormSaathi includes a Manifest V3 Chrome Extension in `extension/` so operators or desktop users can fill **any live website form** (PM-KISAN, Google Forms, bank portals, scholarship sites) by voice or Wispr Flow:
-
-1. Start the FormSaathi server (`npm.cmd run dev`) or deploy it to Vercel.
-2. Open Chrome → `chrome://extensions/` → enable **Developer mode** (top right).
-3. Click **Load unpacked** → select `c:\Users\ASUS\Desktop\FormSaathi\extension`.
-4. Open **any website with a form**, click the **FormSaathi** extension icon, and click **🎙️ इस वेबसाइट का फॉर्म भरें**.
-5. If deployed on Vercel, paste your Vercel URL into the Extension popup and click **Save**.
-
----
-
-## 🤝 Contributing
-
-Pull requests welcome! Key areas:
-- Add more regional languages (Marathi, Gujarati, Bengali)
-- Offline AI mode using on-device models
-- Persistent form drafts via IndexedDB
-- More form templates (driving licence, aadhaar update, etc.)
+- **Server-side API key:** `GEMINI_API_KEY` stays on the server (never bundled in client JS).
+- **Ephemeral form data:** Form inputs remain in browser memory and are cleared on refresh; PDFs are generated locally on the device.
+- **Graceful fallbacks:** Multi-model Gemini fallback chain on the backend + automatic on-device `speechSynthesis` fallback for TTS.
 
 ---
 
 ## 📄 License
 
 MIT License — Free to use, modify, and deploy.
-
----
-
-*Built with ❤️ for rural India — using Next.js, Tailwind CSS, Google Gemini AI*

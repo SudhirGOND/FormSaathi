@@ -1,8 +1,11 @@
 .env.local
 .env
+.env.*.local
 node_modules/
 .next/
 out/
 dist/
 *.log
 .DS_Store
+tsconfig.tsbuildinfo
+Start-FormSaathi.bat
